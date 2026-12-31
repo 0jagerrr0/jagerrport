@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Портфолио — JAGERR PORT{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="eyebrow">03 / SELECTED WORKS</p>
+        <h1 class="page-title">ПОРТФОЛИО<span>.</span></h1>
+        <p class="page-description">
+            Избранные проекты, эксперименты и результаты моей работы.
+        </p>
+    </div>
+</section>
+
+<section class="portfolio-section">
+    <div class="container">
+
+        <div class="portfolio-filters">
+            <button class="filter-button active" data-filter="all">Все</button>
+            <button class="filter-button" data-filter="video">Видео</button>
+            <button class="filter-button" data-filter="creative">Креатив</button>
+            <button class="filter-button" data-filter="web-design">Web Design</button>
+            <button class="filter-button" data-filter="web-dev">Web Development</button>
+            <button class="filter-button" data-filter="graphic">Graphic Design</button>
+        </div>
+
+        <div class="portfolio-grid">
+
+            <!-- PROJECT 001 -->
+            <article class="project-card" data-category="web-dev">
+                <div class="project-image">
+                    <img
+                        src="{% static 'images/projects/project02.png' %}"
+                        alt="JAGERR PORT — персональный сайт-портфолио"
+                    >
+                </div>
+
+                <p class="eyebrow">WEB DEVELOPMENT</p>
+                <h2>JAGERR PORT</h2>
+                <p>Разработка персонального сайта-портфолио.</p>
+            </article>
+
+            <!-- PROJECT 002 -->
+            <article class="project-card" data-category="graphic">
+                <div class="project-image">
+                    <img
+                        src="{% static 'images/projects/project01.png' %}"
+                        alt="Graphic Experiments — графические работы"
+                    >
+                </div>
+
+                <p class="eyebrow">GRAPHIC DESIGN</p>
+                <h2>GRAPHIC EXPERIMENTS</h2>
+                <p>Место для графических работ и визуальных экспериментов.</p>
+            </article>
+
+            <!-- PROJECT 003 -->
+<article class="project-card" data-category="video">
+    <div class="project-image">
+        <img
+            src="{% static 'images/projects/project03beta.png' %}"
+            alt="Video Production — визуальное направление JAGERR PORT"
+        >
+    </div>
+
+    <p class="eyebrow">VIDEO PRODUCTION</p>
+    <h2>VIDEO PRODUCTION</h2>
+    <p>Изучение видеопроизводства, визуального повествования и создание собственных творческих концепций.</p>
+</article>
+
+{% endblock %}

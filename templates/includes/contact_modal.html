@@ -1,0 +1,78 @@
+
+<div class="modal-overlay" id="contact-modal" aria-hidden="true">
+
+    <div class="contact-modal-window"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="modal-title">
+
+        <button class="modal-close"
+                id="contact-modal-close"
+                type="button"
+                aria-label="Закрыть окно">
+            &times;
+        </button>
+
+        <p class="eyebrow">GET IN TOUCH / CONTACT</p>
+
+        <h2 id="modal-title">
+            ЕСТЬ ИДЕЯ?<br>
+            ДАВАЙТЕ ОБСУДИМ<span>.</span>
+        </h2>
+
+        <p class="modal-description">
+            Оставьте свою почту и сообщение.
+            Я свяжусь с вами для обсуждения предложения.
+        </p>
+
+        <form action="{% url 'contact:send_message' %}"
+              method="POST"
+              class="modal-form">
+
+            {% csrf_token %}
+            <div class="contact-honeypot" aria-hidden="true">
+                <input
+                    type="text"
+                    name="company_website"
+                    tabindex="-1"
+                    autocomplete="off"
+                >
+            </div>
+
+            <label for="modal-email">ВАША ПОЧТА</label>
+
+            <input
+                type="email"
+                id="modal-email"
+                name="email"
+                placeholder="example@mail.com"
+                autocomplete="email"
+                maxlength="254"
+                required
+            >
+
+            <label for="modal-message">СООБЩЕНИЕ</label>
+
+            <textarea
+                id="modal-message"
+                name="message"
+                placeholder="Расскажите о вашем предложении..."
+                rows="5"
+                maxlength="5000"
+                required
+            ></textarea>
+
+            <button type="submit" class="modal-submit">
+                ОТПРАВИТЬ СООБЩЕНИЕ ↗
+            </button>
+
+        </form>
+
+        <p class="modal-note">
+            Нажимая «Отправить», вы соглашаетесь на обработку
+            указанных данных для ответа на ваше обращение.
+        </p>
+
+    </div>
+
+</div>

@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Обо мне — JAGERR PORT{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="eyebrow">01 / ABOUT ME</p>
+
+        <h1 class="page-title">
+            ОБО МНЕ<span>.</span>
+        </h1>
+
+        <p class="page-description">
+            Плиговка Максим Леонидович.
+            Исследую творчество, визуальное искусство и цифровые технологии.
+        </p>
+    </div>
+</section>
+
+<section class="about-content">
+    <div class="container about-grid">
+
+        <div class="about-placeholder">
+            <img
+                src="{% static 'images/photo6.jpg' %}"
+                alt="Максим Плиговка — обо мне"
+            >
+        </div>
+
+        <div class="about-text">
+            <p class="eyebrow">WHO I AM</p>
+
+            <h2>НЕ ОГРАНИЧИВАЮ СЕБЯ ОДНИМ НАПРАВЛЕНИЕМ.</h2>
+
+            <p>
+                Мне интересно исследовать разные сферы творчества
+                и технологий, находить необычные решения и превращать
+                идеи в реальные проекты.
+            </p>
+
+            <p>
+                Я изучаю видеопроизводство, графический и веб-дизайн,
+                разработку сайтов и программирование.
+                Для меня важно не только придумать концепцию,
+                но и самостоятельно реализовать её.
+            </p>
+
+            <p>
+                Постоянно осваиваю новые инструменты, экспериментирую
+                с визуальными формами и развиваю технические навыки.
+            </p>
+
+            <div class="about-motto">
+                CREATIVE MIND.<br>
+                TECHNICAL SKILLS.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
+```

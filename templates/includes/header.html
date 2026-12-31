@@ -1,0 +1,42 @@
+
+<header class="header">
+    <div class="container header-inner">
+
+        <a href="{% url 'core:home' %}" class="logo">
+            JAGERR<span>R</span> PORT
+        </a>
+
+        <nav class="navigation" id="site-navigation">
+            <a href="{% url 'core:home' %}">Главная</a>
+            <a href="/about/">Обо мне</a>
+            <a href="/directions/">Направления</a>
+            <a href="/portfolio/">Портфолио</a>
+            <a href="/gallery/">Галерея</a>
+            <a href="/contact/">Контакты</a>
+        </nav>
+
+
+<button
+    type="button"
+    class="header-contact"
+    data-open-contact
+>
+    Связаться ↗
+</button>
+
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="site-navigation"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>

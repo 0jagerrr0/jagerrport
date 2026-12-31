@@ -1,0 +1,64 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Галерея — JAGERR PORT{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+    <div class="container">
+        <p class="eyebrow">04 / VISUAL ARCHIVE</p>
+        <h1 class="page-title">ГАЛЕРЕЯ<span>.</span></h1>
+        <p class="page-description">
+            Личные фотографии, моменты из жизни и визуальные образы,
+            отражающие мой стиль и взгляд на окружающий мир.
+        </p>
+    </div>
+</section>
+
+<section class="gallery-section">
+    <div class="container">
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo9.jpg' %}" alt="Фотография 1">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo11.jpg' %}" alt="Фотография 2">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo12.jpg' %}" alt="Фотография 3">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo8.jpg' %}" alt="Фотография 4">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo13.jpg' %}" alt="Фотография 5">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo4.jpg' %}" alt="Фотография 6">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo3.jpg' %}" alt="Фотография 7">
+            </div>
+
+            <div class="gallery-item gallery-item--portrait">
+                <img src="{% static 'images/photo14.jpg' %}" alt="Фотография 13">
+            </div>
+
+            <div class="gallery-item">
+                <img src="{% static 'images/photo1.jpg' %}" alt="Фотография 9">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

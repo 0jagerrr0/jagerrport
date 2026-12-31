@@ -1,0 +1,92 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}JAGERR PORT — Максим Плиговка{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="container">
+
+        <div class="hero-top">
+            <span>PERSONAL PORTFOLIO / 2026</span>
+            <span>CREATIVE × DIGITAL</span>
+        </div>
+
+        <div class="hero-content">
+
+            <div class="hero-photo">
+                <img
+                    src="{% static 'images/photo5.jpg' %}"
+                    alt="Максим Плиговка"
+                >
+            </div>
+
+            <div class="hero-info">
+
+                <p class="eyebrow">ПОРТФОЛИО</p>
+
+                <h1>
+                    ПЛИГОВКА<br>
+                    МАКСИМ<br>
+                    ЛЕОНИДОВИЧ<span>.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Творчество, визуальные коммуникации и цифровые технологии.
+                    Исследую разные направления, создаю проекты и развиваюсь
+                    на пересечении визуального искусства и digital-индустрии.
+                </p>
+
+                <div class="hero-tags">
+                    <span>VIDEO PRODUCTION</span>
+                    <span>CREATIVE</span>
+                    <span>WEB DEVELOPMENT</span>
+                    <span>GRAPHIC DESIGN</span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="/portfolio/" class="button button-light">
+                        Смотреть портфолио ↗
+                    </a>
+
+                    <a href="/contact/" class="button button-outline">
+                        Связаться со мной
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>INDEPENDENT CREATIVE / DIGITAL SPECIALIST</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="intro-section">
+    <div class="container">
+
+        <p class="eyebrow">01 / INTRODUCTION</p>
+
+        <h2>
+            CREATIVE MIND.<br>
+            TECHNICAL SKILLS.
+        </h2>
+
+        <p>
+            Мне интересно не ограничиваться одним направлением.
+            Я изучаю визуальное искусство, дизайн, видеопроизводство,
+            креативное продюсирование и программирование,
+            превращая идеи в реальные проекты.
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}
+```
